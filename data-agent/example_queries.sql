@@ -1,0 +1,5 @@
+-- Paste here: tested question/SQL pairs for the lakehouse or mirrored SQL source.
+-- This file is intentionally a placeholder; no executable examples are supplied.
+-- For the quiet-advisor demo, use 2026-12-01 as the explicit as-of date.
+-- Put semantic-model DAX examples in the agent's semantic-model configuration,
+-- not in this SQL file.
